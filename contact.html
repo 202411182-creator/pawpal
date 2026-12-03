@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - PawPal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="contact-page">
+
+    <header class="contact-header">
+
+        <div class="contact-search">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" aria-label="Search">
+            <span aria-hidden="true">×</span>
+        </div>
+
+        <nav class="contact-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="adopt.html">ADOPT PAGE</a>
+            <a href="contact.html" aria-current="page">CONTACT US</a>
+        </nav>
+
+        <div class="contact-logo">
+            <img src="assets/pawpall-logo.png" alt="PawPal Logo">
+        </div>
+
+    </header>
+
+    <main class="contact-layout">
+
+        <aside class="contact-sidebar">
+            <h1>GET IN<br>TOUCH</h1>
+
+            <div class="contact-details">
+                <p>☎ &nbsp; +968 9XXXXXXX</p>
+                <p>✉ &nbsp; info@pawpal.com</p>
+                <p>◎ &nbsp; www.pawpal.com</p>
+                <p>● &nbsp; Muscat, Oman</p>
+            </div>
+
+            <div class="map-picture">
+                <img src="assets/oman-map.png" alt="Map of Oman">
+            </div>
+        </aside>
+
+        <section class="contact-poster">
+            <h2>ADOPT ME</h2>
+            <img src="assets/contact-dog.png" alt="Cute dog with megaphone">
+        </section>
+
+        <section class="contact-form-section">
+
+            <h2>CONTACT US</h2>
+
+            <form class="pawpal-form" id="pawpal-form">
+
+                <label for="first-name">First name</label>
+                <input
+                    id="first-name"
+                    name="first-name"
+                    type="text"
+                    placeholder="Your name"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="Your email"
+                    required
+                >
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Your message"
+                    required
+                ></textarea>
+
+                <p>
+                    Your information will only be used to respond
+                    to your enquiry.
+                </p>
+
+                <button type="submit">SEND</button>
+
+                <p id="form-feedback"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="contact-footer">
+
+        <div class="footer-cat" aria-hidden="true">🐈‍⬛</div>
+
+        <p>
+            THANK YOU FOR CARING ABOUT ANIMALS. EVERY PAW<br>
+            DESERVES A LOVING HOME! DO NOT FORGET TO FOLLOW US
+        </p>
+
+        <div class="follow-us">
+            Follow Us
+            <div>◎ &nbsp; f &nbsp; ▣</div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
